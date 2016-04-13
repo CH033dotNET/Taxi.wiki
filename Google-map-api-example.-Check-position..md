@@ -1,6 +1,6 @@
 Лінк на повний [Example](https://drive.google.com/file/d/0B9ntKf0Ww7V5dWw2V1ZWSFBuWkU/view?usp=sharing).
 
-[Start](https://developers.google.com/maps/documentation/javascript/tutorial#Map_DOM_Elements). Лінк для початку роботи. 
+[Лінк](https://developers.google.com/maps/documentation/javascript/tutorial#Map_DOM_Elements) для початку роботи. 
 Ініціалізувати радив би не як в прикладі (через посилання), а так:
 
 `google.maps.event.addDomListener(window, 'load', initMap);`
