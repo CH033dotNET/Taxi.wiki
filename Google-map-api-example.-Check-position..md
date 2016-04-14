@@ -5,7 +5,7 @@
 
 `google.maps.event.addDomListener(window, 'load', initMap);`
 
-При підключені скріптів краще не юзати async. Наприклад, для підключення і правильної бібліотеки google-maps-utility-library потрібен вже завантажений Google map API
+При підключені скріптів краще не юзати async. Наприклад, для підключення і правильної роботи бібліотеки google-maps-utility-library потрібен вже завантажений Google map API.
 
 В мене виникали помилки при підключенні google-maps-utility-library.
 
