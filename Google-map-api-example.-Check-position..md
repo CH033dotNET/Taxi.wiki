@@ -7,8 +7,6 @@
 
 При підключені скріптів краще не юзати async. Наприклад, для підключення і правильної роботи бібліотеки google-maps-utility-library потрібен вже завантажений Google map API.
 
-В мене виникали помилки при підключенні google-maps-utility-library.
-
 Потім краще розібратися з основними [поняттями](https://developers.google.com/maps/documentation/javascript/basics), [елементами](https://developers.google.com/maps/documentation/javascript/controls) і [подіями](https://developers.google.com/maps/documentation/javascript/events).
 
 Для малювання я юзав [Drawing library](https://developers.google.com/maps/documentation/javascript/drawinglayer#drawingmanager_options).
